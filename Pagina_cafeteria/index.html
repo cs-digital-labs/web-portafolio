@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cafetería | El sabor de lo artesanal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/main.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lora:ital@1&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+
+</head>
+
+<body class="bg-[#FAF7F2] text-[#4A3728]">
+
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 py-4 shadow-sm">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl tracking-tighter uppercase ">Mi Cafetería</div>
+
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-[#A67C52] transition Pacifico">Inicio</a>
+                <a href="#menu" class="hover:text-[#A67C52] transition Pacifico ">Menú</a>
+                <a href="#nosotros" class="hover:text-[#A67C52] transition Pacifico">Nosotros</a>
+                <a href="#contacto" class="hover:text-[#A67C52] transition Pacifico">Contacto</a>
+                <button
+                    class="bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35] Pacifico">ORDENAR</button>
+            </div>
+
+            <!-- NAV MÓVIL (Solo visible en celular) -->
+            <button class="md:hidden text-2xl roboto-font" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!--NAV Móvil menú-->
+            <div id="mobile-menu"
+                class="hidden lg:hidden fixed h-[80vh] !bg-white pb-[50%] inset-0 z-50 flex flex-col items-center justify-center gap-4 text-2xl">
+                <button id="close-menu" class="absolute top-5 right-5 text-4xl">&times;</button>
+                <a href="#inicio" class="hover:text-[#A67C52] Pacifico mt-60">Inicio</a>
+                <a href="menu" class="hover:text-[#A67C52] Pacifico">Menú</a>
+                <a href="#nosotros" class="hover:text-[#A67C52] Pacifico">Nosotros</a>
+                <a href="#contacto" class="hover:text-[#A67C52] Pacifico">Contacto</a>
+                <a href="#ordenar" class=" hover:text-[#A67C52] Pacifico">ORDENAR</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="relative h-[80vh] flex items-center justify-center overflow-hidden bg-[#E6D5C3]">
+        <div class="absolute inset-0 z-0">
+            <img src="https://media.istockphoto.com/id/1222408846/es/foto/vista-superior-de-la-taza-de-caf%C3%A9-con-caf%C3%A9-con-panes-o-bollo-croissant-y-panader%C3%ADa-sobre-mesa.jpg?s=170667a&w=0&k=20&c=mxq4t3M20WlsavqZiZ3YgVNegxBdaBQfIA_2-R_EcAA="
+                class="w-full h-full object-cover opacity-80" alt="Fondo Cafetería">
+        </div>
+
+        <div class="relative z-10 text-center px-6">
+            <p class="uppercase tracking-[0.3em] text-sm mb-4">Hecho con amor cada mañana</p>
+            <h1 class="text-5xl md:text-7xl font-light mb-8">Recién Horneado, <br> Solo para Ti</h1>
+            <button
+                class="roboto-font border-2 border-[#4A3728] px-10 py-3 rounded-full font-bold hover:bg-[#4A3728] hover:text-white transition-all duration-300">
+                ORDENA AHORA
+            </button>
+        </div>
+    </header>
+
+    <section id="menu" class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl text-center mb-16 font-light italic">¿Por qué elegirnos?</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-center pl-[15%] pr-[15%]">
+            <div class="text-center group">
+                <div class="overflow-hidden rounded-lg mb-6 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=600"
+                        class="w-full h-80 object-cover group-hover:scale-110 transition duration-500" alt="Pan">
+                </div>
+                <h3 class="text-xl mb-2 font-semibold">Pan Artesanal</h3>
+                <p class="text-sm text-gray-600 mb-6">Masa madre y procesos tradicionales.</p>
+                <button class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
+                    Menú</button>
+            </div>
+
+            <div class="text-center group">
+                <div class="overflow-hidden rounded-lg mb-6 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=600"
+                        class="w-full h-80 object-cover group-hover:scale-110 transition duration-500" alt="Pasteles">
+                </div>
+                <h3 class="text-xl mb-2 font-semibold">Pastelería Dulce</h3>
+                <p class="text-sm text-gray-600 mb-6">El equilibrio perfecto de sabor.</p>
+                <button class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
+                    Menú</button>
+            </div>
+
+            <div class="text-center group">
+                <div class="overflow-hidden rounded-lg mb-6 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=600"
+                        class="w-full h-80 object-cover group-hover:scale-110 transition duration-500" alt="Tortas">
+                </div>
+                <h3 class="text-xl mt-[1rem] mb-2 font-semibold">Tortas a Pedido</h3>
+                <p class="text-sm text-gray-600 mb-6">Para tus momentos especiales.</p>
+                <button class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
+                    Menú</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="bg-[#E6D5C3] py-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-light italic mb-6">Visítanos Hoy</h2>
+                <p class="mb-8 text-lg">Disfruta del mejor ambiente y el aroma a café recién molido en el corazón de la
+                    ciudad.</p>
+                <button
+                    class="roboto-font bg-[#4A3728] text-white px-10 py-3 rounded-full hover:bg-[#634A35] transition">VER
+                    UBICACIÓN</button>
+            </div>
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=400"
+                    class="rounded-lg shadow-md" alt="Local">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=400"
+                    class="rounded-lg shadow-md mt-8" alt="Café">
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-gray-200">
+        <p class="text-xs tracking-widest uppercase">&copy; 2026 Mi Cafetería. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuLinks = document.querySelectorAll('#mobile-menu a');
+
+        menuBtn.onclick = () => mobileMenu.classList.remove('hidden');
+        closeBtn.onclick = () => mobileMenu.classList.add('hidden');
+
+        // Cerrar menú al hacer clic en un link
+        menuLinks.forEach(link => {
+            link.onclick = () => mobileMenu.classList.add('hidden');
+        });
+    </script>
+</body>
+
+</html>

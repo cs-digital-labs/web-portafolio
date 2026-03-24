@@ -1,0 +1,65 @@
+:root {
+    --primary-brown: #462d20;
+    --accent-cream: #e7ded2;
+}
+
+/* Importar una fuente elegante de Google Fonts */
+body,
+p {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: italic;
+}
+
+h1,
+h2,
+h3,
+.Pacifico {
+    /*font-family: 'Playfair Display', serif; */
+
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.roboto-font {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+/* Efecto de scroll suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Alineación perfecta para el menú de navegación */
+.md\:flex {
+    display: flex;
+    align-items: center;
+    /* Alineación vertical al centro */
+    justify-content: center;
+    /* Opcional: asegura espacio uniforme */
+}
+
+/* Ajuste fino para los enlaces */
+.md\:flex a {
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    /* Para que el área de clic sea uniforme */
+}
+
+/* Ajuste para el botón si el texto interno se ve movido */
+.md\:flex button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    /* Evita que el interlineado empuje el texto abajo */
+}

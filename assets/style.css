@@ -1,0 +1,43 @@
+.marg_top-40 {
+    margin-top: 45px;
+}
+
+.h1_px {
+    font-size: 60px;
+}
+
+.subtitle_px {
+    font-size: 20px;
+}
+
+.margin_r {
+    margin-right: 20%;
+    margin-top: 10px;
+}
+
+.tamaño_cuadricula {
+    height: 200px;
+    width: 60%;
+}
+
+.border_ti {
+    border-right: 4px;
+    border-color: rgb(255, 255, 255);
+}
+
+.border_td {
+    border-left: 4px white;
+}
+
+.tamaño_ci {
+    height: 98px;
+    width: 49%;
+}
+
+.ml {
+    margin-left: -2px;
+}
+
+.border-b-2 {
+    border-bottom: solid 4px grey;
+}

@@ -1,0 +1,11 @@
+FUENTES: {
+
+Títulos: Pacifico (Handwritten) – 
+Texto Principal: Lora (Serif) – 
+Botones (CTA): Montserrat (Sans-serif) – 
+}
+
+COLORES: {
+
+    
+}

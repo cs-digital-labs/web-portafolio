@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio CS | Programador</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilos personalizados para complementar Tailwind */
+        .card-container {
+            min-height: 80vh;
+            width: 80%;
+            background-color: rgb(235, 230, 230);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            display: flex;
+            box-shadow: 0 10px 25px 5px rgba(0, 0, 0);
+        }
+
+        .card-container-white {
+            min-height: 80vh;
+            width: 80%;
+            background-color: rgb(255, 255, 255);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            display: flex;
+            box-shadow: 0 10px 25px 5px rgba(0, 0, 0);
+        }
+
+        .sidebar {
+            width: 20%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content-area {
+            width: 80%;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .m-t-b {
+            margin-top: 2rem;
+            margin-bottom: 7rem;
+        }
+
+        .icons {
+            width: 50rem;
+            height: 2rem;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-200">
+
+    <!-- NAV MÓVIL (Solo visible en celular) -->
+    <div class="lg:hidden bg-[#FF8C00] p-4 flex justify-between items-center sticky top-0 z-50 shadow-md">
+        <span class="font-black text-white italic">PORTAFOLIO</span>
+        <button id="menu-btn" class="text-white focus:outline-none">
+            <svg xmlns="http://www.w3.org" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- MENÚ DESPLEGABLE MÓVIL -->
+    <div id="mobile-menu"
+        class="hidden lg:hidden bg-white fixed inset-0 z-40 flex flex-col items-center justify-center gap-8 text-2xl font-bold">
+        <button id="close-menu" class="absolute top-5 right-5 text-4xl">&times;</button>
+        <a href="#home" class="hover:text-[#FF8C00]">HOME</a>
+        <a href="#about" class="hover:text-[#FF8C00]">SOBRE MÍ</a>
+        <a href="#services" class="hover:text-[#FF8C00]">SERVICIOS</a>
+        <a href="#portfolio" class="hover:text-[#FF8C00]">PORTAFOLIO</a>
+        <a href="#testimonials" class="hover:text-[#FF8C00]">TESTIMONIOS</a>
+        <a href="#contact" class="hover:text-[#FF8C00]">CONTACTO</a>
+    </div>
+
+
+    <!-- Fondo Fijo -->
+    <img src="https://img.freepik.com/foto-gratis/fondo-gris-pintado_53876-94041.jpg" alt="Fondo Gris"
+        class="fixed inset-0 w-full h-full object-cover -z-10" />
+
+    <div class="flex flex-col items-center py-20 gap-20">
+
+        <!-- 1. HOME -->
+        <section id="home" class="card-container-white m-t-b flex flex-col lg:flex-row h-[80%]">
+            <div class="w-full lg:w-2/4 flex flex-col justify-center items-center p-10 text-center">
+                <h1 class="text-5xl font-extrabold text-gray-900 tracking-tight mb-4">
+                    ¡SALUDOS! <br> SOY <span class="text-[#FF8C00]">CARLOS</span>
+                </h1>
+                <p class="bg-[#FF8C00] text-white px-6 py-2 rounded font-bold mb-6">Programador / Desarrollador WEB</p>
+                <p class="text-gray-600 mb-8 italic">"Transformo ideas complejas en soluciones digitales eficientes y
+                    escalables."</p>
+                <a href="#about"
+                    class="bg-[#FF8C00] text-white px-8 py-3 rounded-full hover:bg-orange-600 transition shadow-lg">Más
+                    Sobre Mí</a>
+            </div>
+            <div class="w-1/2  hidden lg:block bg-gray-200">
+                <!-- Reemplaza con tu imagen -->
+                <div class="h-full w-full bg-gray-300 flex items-center justify-center text-gray-500">
+                    <img src="./src/imagen_portafolio.png" alt="Perfil" class="h-full w-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SOBRE MÍ -->
+        <section id="about" class="card-container m-t-b flex flex-col lg:flex-row">
+            <!-- Sidebar común -->
+            <div class="sidebar hidden lg:flex lg:h-[80vh] lg:w-1/3">
+                <div class="h-1/3 bg-gray-300 overflow-hidden"><img src="./src/Perfil.png"
+                        class="h-full w-full object-cover object-center"></div>
+                <nav
+                    class="h-2/3 bg-[#FF8C00] flex flex-col items-center justify-center gap-4 text-sm font-bold text-black/70">
+                    <a href="#home" class="hover:text-white transition">HOME</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#about" class="text-white">MÁS SOBRE MI</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#services" class="hover:text-white transition">MIS SERVICIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#portfolio" class="hover:text-white transition">PORTAFOLIO</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#testimonials" class="hover:text-white transition">TESTIMONIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#contact" class="hover:text-white transition">CONTACTOS</a>
+                </nav>
+            </div>
+            <div
+                class="content-area w-full lg:w-2/3 p-6 lg:px-6 flex flex-col justify-center items-center lg:items-start text-justify p-10">
+                <h2 class="text-3xl font-black border-4 border-black inline-block px-6 py-2 mb-6 w-fit text-center">MÁS SOBRE MI
+                </h2>
+                <p class="text-xl mb-4">Soy <span class="font-bold text-[#FF8C00]">Carlos Serrano</span></p>
+                <p class="text-gray-700 leading-relaxed mb-8">Como programador especializado en Python y tecnologías
+                    web, ayudo a
+                    empresas y
+                    emprendedores a llevar su presencia digital al siguiente nivel. Mi trabajo se
+                    centra en el desarrollo de arquitecturas robustas y flujos de trabajo automatizados
+                    que simplifican tareas complejas y mejoran la productividad. Estoy comprometido con
+                    el aprendizaje continuo y la implementación de las tecnologías más punteras del
+                    sector para cada proyecto.</p>
+
+                <div class="grid grid-cols-2 bg-black text-white lg:p-8 py-8 rounded-lg text-center gap-4">
+                    <div class="border-r border-gray-700 py-4">
+                        <p class="text-[#FF8C00] text-3xl font-bold">15+</p>
+                        <p class="text-xs uppercase tracking-widest">Proyectos</p>
+                    </div>
+                    <div class="pt-5 lg:pr-0 pr-4">
+                        <div class=" flex justify-center gap-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icons">
+                                <path fill="#ff8c00"
+                                    d="M535.8 264.5C528.1 233.6 513.5 210.3 482.4 210.3L442.3 210.3L442.3 257.7C442.3 294.5 411.1 325.5 375.5 325.5L268.7 325.5C239.5 325.5 215.3 350.5 215.3 379.8L215.3 481.6C215.3 510.6 240.5 527.6 268.7 535.9C302.5 545.8 335 547.6 375.5 535.9C402.4 528.1 428.9 512.4 428.9 481.6L428.9 440.9L322.2 440.9L322.2 427.3L482.4 427.3C513.5 427.3 525 405.6 535.8 373.1C547 339.6 546.5 307.4 535.8 264.5zM382.2 508.7C374.6 509.2 367.3 505.5 363.3 499C359.4 492.4 359.4 484.3 363.3 477.7C367.3 471.2 374.6 467.5 382.2 468C389.8 467.5 397.1 471.2 401.1 477.7C405 484.3 405 492.4 401.1 499C397.1 505.5 389.8 509.2 382.2 508.7zM263.8 312.1L370.6 312.1C400.3 312.1 424 287.6 424 257.8L424 155.9C424 126.9 399.6 105.2 370.6 100.3C334.8 94.4 295.9 94.7 263.8 100.4C218.6 108.4 210.4 125.1 210.4 156L210.4 196.7L317.3 196.7L317.3 210.3L170.3 210.3C139.2 210.3 112 229 103.5 264.5C93.7 305.2 93.3 330.6 103.5 373.1C111.1 404.7 129.2 427.3 160.3 427.3L197 427.3L197 378.5C197 343.2 227.5 312.1 263.8 312.1zM257.2 128.7C268.5 128.7 277.6 137.8 277.6 149.1C277.6 160.4 268.5 169.5 257.2 169.5C245.9 169.5 236.8 160.4 236.8 149.1C236.8 137.8 245.9 128.7 257.2 128.7z" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icons">
+                                <path fill="#ff8c00"
+                                    d="M128 96L162.9 491.8L319.5 544L477.1 491.8L512 96L128 96zM436.2 223.9L252.4 223.9L256.5 273.3L432.1 273.3L418.5 421.7L320.6 448.7L320.6 449L319.5 449L220.8 421.7L214.8 345.9L262.5 345.9L266 384L319.5 398.5L373.2 384L379.2 321.8L212.3 321.8L199.5 176.2L440.6 176.2L436.2 223.9z" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icons">
+                                <path fill="#ff8c00"
+                                    d="M128 96L162.9 491.8L320 544L477.1 491.8L512 96L128 96zM441.1 176L436.3 223.3L321 272.6L320.7 272.7L432.2 272.7L419.4 419.3L321.2 448L222.4 418.8L216 344.9L264.9 344.9L268.1 383.2L320.7 396.5L375.4 381.1L379.1 319.5L212.8 319L212.8 318.9L212.6 319L209 272.7L321.1 226L327.6 223.3L204.7 223.3L198.9 176L441.1 176z" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icons">
+                                <path fill="#ff8c00"
+                                    d="M96 96L96 544L544 544L544 96L96 96zM339.8 445.4C339.8 489 314.2 508.9 276.9 508.9C243.2 508.9 223.7 491.5 213.7 470.4L248 449.7C254.6 461.4 260.6 471.3 275.1 471.3C288.9 471.3 297.7 465.9 297.7 444.8L297.7 301.7L339.8 301.7L339.8 445.4zM439.4 508.9C400.3 508.9 375 490.3 362.7 465.9L397 446.1C406 460.8 417.8 471.7 438.5 471.7C455.9 471.7 467.1 463 467.1 450.9C467.1 436.5 455.7 431.4 436.4 422.9L425.9 418.4C395.5 405.5 375.4 389.2 375.4 354.9C375.4 323.3 399.5 299.3 437 299.3C463.8 299.3 483 308.6 496.8 333L464 354C456.8 341.1 449 336 436.9 336C424.6 336 416.8 343.8 416.8 354C416.8 366.6 424.6 371.7 442.7 379.6L453.2 384.1C489 399.4 509.1 415.1 509.1 450.3C509.1 488.1 479.3 508.9 439.4 508.9z" />
+                            </svg>
+                        </div>
+                        <p class="text-xs uppercase tracking-widest">Stack Tecnológico</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.5 SERVICIOS -->
+        <section id="services" class="card-container m-t-b flex flex-col lg:flex-row">
+            <div class="sidebar hidden lg:flex lg:h-[80vh] lg:w-1/3">
+                <!-- Mantener la misma estructura de sidebar que ya tienes -->
+                <div class="h-1/3 bg-gray-300"><img src="./src/Perfil.png" class="h-full w-full object-cover"></div>
+                <nav
+                    class="h-2/3 bg-[#FF8C00] flex flex-col items-center justify-center gap-4 text-sm font-bold text-black/70">
+                    <a href="#home" class="hover:text-white transition">HOME</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#about" class="hover:text-white transition">MÁS SOBRE MI</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#services" class="text-white">MIS SERVICIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#portfolio" class="hover:text-white transition">PORTAFOLIO</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#testimonials" class="hover:text-white transition">TESTIMONIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#contact" class="hover:text-white transition">CONTACTOS</a>
+                </nav>
+            </div>
+
+            <div
+                class="content-area w-full lg:w-2/3 p-6 lg:px-6 flex flex-col justify-center items-center lg:items-start p-10">
+                <h2 class="text-3xl font-black border-4 border-black inline-block px-6 py-2 mb-10 w-fit">SERVICIOS</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Servicio 1 -->
+                    <div class="p-6 border-2 border-gray-100 hover:border-[#FF8C00] transition-all group">
+                        <div class="mb-4 text-[#FF8C00]">
+                            <svg xmlns="http://www.w3.org" class="w-10 h-10" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Desarrollo Web</h3>
+                        <p class="text-sm text-gray-600">Creación de sitios modernos, responsivos y optimizados usando
+                            HTML, CSS y JavaScript.</p>
+                    </div>
+
+                    <!-- Servicio 2 -->
+                    <div class="p-6 border-2 border-gray-100 hover:border-[#FF8C00] transition-all group">
+                        <div class="mb-4 text-[#FF8C00]">
+                            <svg xmlns="http://www.w3.org" class="w-10 h-10" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Apps con Python</h3>
+                        <p class="text-sm text-gray-600">Automatización de tareas, scripts personalizados y desarrollo
+                            de lógica de negocios eficiente.</p>
+                    </div>
+
+                    <!-- Servicio 3 -->
+                    <div class="p-6 border-2 border-gray-100 hover:border-[#FF8C00] transition-all group">
+                        <div class="mb-4 text-[#FF8C00]">
+                            <svg xmlns="http://www.w3.org" class="w-10 h-10" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Diseño UI/UX</h3>
+                        <p class="text-sm text-gray-600">Interfaces intuitivas enfocadas en la experiencia del usuario y
+                            en la identidad de tu marca.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. PORTAFOLIO -->
+        <section id="portfolio" class="card-container m-t-b flex flex-col lg:flex-row">
+            <div class="sidebar hidden lg:flex lg:h-[80vh] lg:w-1/3">
+                <div class="h-1/3 bg-gray-300"><img src="./src/Perfil.png" class="h-full w-full object-cover"></div>
+                <nav
+                    class="h-2/3 bg-[#FF8C00] flex flex-col items-center justify-center gap-4 text-sm font-bold text-black/70">
+                    <a href="#home" class="hover:text-white transition">HOME</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#about" class="hover:text-white transition">MÁS SOBRE MI</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#services" class="hover:text-white transition">MIS SERVICIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#portfolio" class="text-white">PORTAFOLIO</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#testimonials" class="hover:text-white transition">TESTIMONIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#contact" class="hover:text-white transition">CONTACTOS</a>
+                </nav>
+            </div>
+            <div
+                class="content-area w-full lg:w-2/3 p-6 lg:px-6 flex flex-col justify-center items-center lg:items-start p-10 ">
+                <h2 class="text-3xl font-black border-4 border-black inline-block px-6 py-2 mb-10 w-fit">PORTAFOLIO</h2>
+                <!-- BOTONES DE FILTRADO -->
+                <div class="flex gap-4 mb-8 font-bold text-sm">
+                    <button onclick="filterSelection('all')"
+                        class="border-b-2 border-[#FF8C00] hover:text-[#FF8C00] transition">TODO</button>
+                    <button onclick="filterSelection('web')" class="hover:text-[#FF8C00] transition">PÁGINAS
+                        WEB</button>
+                    <button onclick="filterSelection('apps')" class="hover:text-[#FF8C00] transition">APPS</button>
+                </div>
+
+                <!-- GALERÍA -->
+                <!-- GALERÍA CON MICRO-DESCRIPCIONES -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 h-fit">
+
+                    <!-- Proyecto Web 1 (Cafetería) -->
+                    <a href="Pagina_cafeteria/index.html" target="_blank"
+                        class="project-item web bg-gray-100 rounded overflow-hidden group relative h-64 block">
+                        <img src="./src/Pagina_cafeteria(1).png" class="w-full h-full object-cover">
+
+                        <!-- Capa de información al hacer hover -->
+                        <div
+                            class="absolute inset-0 bg-[#FF8C00]/90 opacity-0 group-hover:opacity-100 flex flex-col items-center justify-center transition-all duration-300 p-4 text-center">
+                            <span class="text-white font-black text-lg mb-1 uppercase">Cafetería Gourmet</span>
+                            <!-- MICRO-DESCRIPCIÓN -->
+                            <p class="text-white text-xs mb-3 leading-tight">Menú digital interactivo y sistema de
+                                reservas. Desarrollado con HTML/Tailwind.</p>
+                            <span
+                                class="text-black bg-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Ver
+                                Sitio Web →</span>
+                        </div>
+                    </a>
+
+                    <!-- Proyecto Web 2 (Informativa) -->
+                    <a href="Pagina_informativa/index.html" target="_blank"
+                        class="project-item web bg-gray-100 rounded overflow-hidden group relative h-64 block">
+                        <img src="./src/pagina_informativa.png" class="w-full h-full object-cover">
+
+                        <div
+                            class="absolute inset-0 bg-[#FF8C00]/90 opacity-0 group-hover:opacity-100 flex flex-col items-center justify-center transition-all duration-300 p-4 text-center">
+                            <span class="text-white font-black text-lg mb-1 uppercase">Landing Page Corp</span>
+                            <!-- MICRO-DESCRIPCIÓN -->
+                            <p class="text-white text-xs mb-3 leading-tight">Optimización SEO y diseño responsivo para
+                                empresa de logística.</p>
+                            <span
+                                class="text-black bg-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Ver
+                                Sitio Web →</span>
+                        </div>
+                    </a>
+
+                    <!-- App Python -->
+                    <a href="https://github.com" target="_blank"
+                        class="project-item apps bg-gray-100 rounded overflow-hidden group relative h-64 block">
+                        <img src="https://via.placeholder.com" class="w-full h-full object-cover">
+
+                        <div
+                            class="absolute inset-0 bg-[#FF8C00]/90 opacity-0 group-hover:opacity-100 flex flex-col items-center justify-center transition-all duration-300 p-4 text-center">
+                            <span class="text-white font-black text-lg mb-1 uppercase">Task Automator</span>
+                            <!-- MICRO-DESCRIPCIÓN -->
+                            <p class="text-white text-xs mb-3 leading-tight">Script en Python para automatizar reportes
+                                Excel diarios en segundos.</p>
+                            <span
+                                class="text-black bg-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Ver
+                                Código →</span>
+                        </div>
+                    </a>
+
+                </div>
+
+        </section>
+
+        <!-- 4. TESTIMONIOS -->
+        <section id="testimonials" class="card-container m-t-b flex flex-col lg:flex-row">
+            <div class="sidebar hidden lg:flex lg:h-[80vh] lg:w-1/3">
+                <div class="h-1/3 bg-gray-300"><img src="./src/Perfil.png" class="h-full w-full object-cover"></div>
+                <nav
+                    class="h-2/3 bg-[#FF8C00] flex flex-col items-center justify-center gap-4 text-sm font-bold text-black/70">
+                    <a href="#home" class="hover:text-white transition">HOME</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#about" class="hover:text-white transition">MÁS SOBRE MI</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#services" class="hover:text-white transition">MIS SERVICIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#portfolio" class="hover:text-white transition">PORTAFOLIO</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#testimonials" class="text-white">TESTIMONIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#contact" class="hover:text-white transition">CONTACTOS</a>
+                </nav>
+            </div>
+            <div
+                class="content-area w-full lg:w-2/3 p-6 lg:px-6 flex flex-col justify-center items-center lg:items-start p-10">
+                <h2 class="text-3xl font-black border-4 border-black inline-block px-6 py-2 mb-10 w-fit">TESTIMONIOS
+                </h2>
+                <div class="space-y-6">
+                    <div class="bg-gray-50 p-6 border-l-8 border-[#FF8C00] italic">
+                        "Carlos superó todas nuestras expectativas. Su capacidad para resolver problemas técnicos es
+                        increíble."
+                        <p class="not-italic font-bold mt-2 text-sm text-gray-500">- Juan Pérez, CEO TechCorp</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 border-l-8 border-[#FF8C00] italic">
+                        "Un profesional excepcional, entregó el proyecto antes de tiempo y con una calidad impecable."
+                        <p class="not-italic font-bold mt-2 text-sm text-gray-500">- María García, Emprendedora</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CONTACTO -->
+        <section id="contact" class="card-container m-t-b flex flex-col lg:flex-row">
+            <div class="sidebar hidden lg:flex lg:w-1/3">
+                <div class="h-1/3 bg-gray-300"><img src="./src/Perfil.png" class="h-full w-full object-cover"></div>
+                <nav
+                    class="h-2/3 bg-[#FF8C00] flex flex-col items-center justify-center gap-4 text-sm font-bold text-black/70">
+                    <a href="#home" class="hover:text-white transition">HOME</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#about" class="hover:text-white transition">MÁS SOBRE MI</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#services" class="hover:text-white transition">MIS SERVICIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#portfolio" class="hover:text-white transition">PORTAFOLIO</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#testimonials" class="hover:text-white transition">TESTIMONIOS</a>
+                    <div class="w-8 h-[2px] bg-black/20"></div>
+                    <a href="#contact" class="text-white">CONTACTOS</a>
+                </nav>
+            </div>
+
+            <div
+                class="content-area w-full lg:w-2/3 p-6 lg:px-6 flex flex-col justify-center items-center lg:items-start p-10">
+                <h2 class="text-3xl font-black border-4 border-black inline-block px-6 py-2 mb-6 w-fit">CONTACTO</h2>
+
+                <!-- TEXTO DE INVITACIÓN -->
+                <div class="mb-8">
+                    <p class="text-lg font-semibold text-gray-800">¿Tienes un proyecto en mente?</p>
+                    <p class="text-gray-600">Escríbeme con total confianza para platicar tus ideas, estoy disponible
+                        para consultas sin ningún compromiso</p>
+                </div>
+
+                <!-- DATOS DE CONTACTO RÁPIDO (TELÉFONO) -->
+                <div class="mb-8 flex items-center gap-3 group">
+                    <div class="bg-[#FF8C00] p-2 rounded-full text-white">
+                        <svg xmlns="http://www.w3.org" class="w-.5 h-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                    </div>
+                    <a href="https://wa.me" target="_blank"
+                        class="font-bold text-gray-700 hover:text-[#FF8C00] transition">
+                        +58 414 083 1872 <span class="text-xs font-normal text-gray-400 ml-2">(WhatsApp)</span>
+                    </a>
+                </div>
+
+                <!-- FORMULARIO -->
+
+                <form action="https://formspree.io/f/xjgaoyaz" method="POST" class="grid grid-cols-1 gap-4 w-[80%]">
+
+                    <input type="text" name="nombre" placeholder="Nombre" required
+                        class="p-3 border-2 border-gray-200 outline-[#FF8C00]">
+                    <input type="email" name="email" placeholder="Email" required
+                        class="p-3 border-2 border-gray-200 outline-[#FF8C00]">
+                    <input type="text" name="_gotcha" style="display:none">
+                    <textarea name="mensaje" placeholder="Tu mensaje" required
+                        class="p-3 border-2 border-gray-200 h-32 outline-[#FF8C00]"></textarea>
+
+                    <button type="submit" class="bg-black text-white py-3 font-bold hover:bg-[#FF8C00] transition">
+                        ENVIAR MENSAJE
+                    </button>
+                </form>
+
+
+                <div class=" pt-5 border-t border-gray-200 flex w-full items-center justify-center gap-6">
+                    <a href="https://github.com/casemantica-afk" target="_blank"
+                        class="hover:text-[#FF8C00] transition">GITHUB</a>
+                    <a href="https://linkedin.com" target="_blank" class="hover:text-[#FF8C00] transition">LINKEDIN</a>
+                    <a href="https://instagram.com" target="_blank"
+                        class="hover:text-[#FF8C00] transition">INSTAGRAM</a>
+                </div>
+            </div>
+
+
+        </section>
+
+
+    </div>
+
+    <!-- SCRIPT PARA FILTRAR -->
+    <script>
+        function filterSelection(category) {
+            const items = document.querySelectorAll('.project-item');
+            items.forEach(item => {
+                if (category === 'all') {
+                    item.style.display = 'block';
+                } else {
+                    item.classList.contains(category) ? item.style.display = 'block' : item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <!-- SCRIPT PARA MENU MOVIL-->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuLinks = document.querySelectorAll('#mobile-menu a');
+
+        menuBtn.onclick = () => mobileMenu.classList.remove('hidden');
+        closeBtn.onclick = () => mobileMenu.classList.add('hidden');
+
+        // Cerrar menú al hacer clic en un link
+        menuLinks.forEach(link => {
+            link.onclick = () => mobileMenu.classList.add('hidden');
+        });
+    </script>
+
+</body>
+
+</html>
