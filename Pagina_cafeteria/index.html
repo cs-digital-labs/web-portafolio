@@ -32,8 +32,8 @@
                 <a href="#menu" class="hover:text-[#A67C52] transition Pacifico ">Menú</a>
                 <a href="#nosotros" class="hover:text-[#A67C52] transition Pacifico">Nosotros</a>
                 <a href="#contacto" class="hover:text-[#A67C52] transition Pacifico">Contacto</a>
-                <button
-                    class="bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35] Pacifico">ORDENAR</button>
+                <button onclick="mostrarMenu()" class=" bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]
+                    Pacifico">ORDENAR</button>
             </div>
 
             <!-- NAV MÓVIL (Solo visible en celular) -->
@@ -63,7 +63,7 @@
         <div class="relative z-10 text-center px-6">
             <p class="uppercase tracking-[0.3em] text-sm mb-4">Hecho con amor cada mañana</p>
             <h1 class="text-5xl md:text-7xl font-light mb-8">Recién Horneado, <br> Solo para Ti</h1>
-            <button
+            <button onclick="mostrarMenu()"
                 class="roboto-font border-2 border-[#4A3728] px-10 py-3 rounded-full font-bold hover:bg-[#4A3728] hover:text-white transition-all duration-300">
                 ORDENA AHORA
             </button>
@@ -81,7 +81,8 @@
                 </div>
                 <h3 class="text-xl mb-2 font-semibold">Pan Artesanal</h3>
                 <p class="text-sm text-gray-600 mb-6">Masa madre y procesos tradicionales.</p>
-                <button class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
+                <button onclick="mostrarMenu()"
+                    class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
                     Menú</button>
             </div>
 
@@ -92,7 +93,8 @@
                 </div>
                 <h3 class="text-xl mb-2 font-semibold">Pastelería Dulce</h3>
                 <p class="text-sm text-gray-600 mb-6">El equilibrio perfecto de sabor.</p>
-                <button class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
+                <button onclick="mostrarMenu()"
+                    class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
                     Menú</button>
             </div>
 
@@ -103,7 +105,8 @@
                 </div>
                 <h3 class="text-xl mt-[1rem] mb-2 font-semibold">Tortas a Pedido</h3>
                 <p class="text-sm text-gray-600 mb-6">Para tus momentos especiales.</p>
-                <button class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
+                <button onclick="mostrarMenu()"
+                    class="roboto-font bg-[#4A3728] text-white px-6 py-2 rounded-full hover:bg-[#634A35]">Ver
                     Menú</button>
             </div>
         </div>
@@ -128,6 +131,90 @@
         </div>
     </section>
 
+    <!--Menú de la cafeteria-->
+    <div id="menu-cafeteria"
+        class="hidden fixed inset-0 z-50 bg-[#F4F1EA] overflow-y-auto p-8 md:p-16 flex flex-col items-center text-[#4A4238] font-serif shadow-inner">
+
+        <button onclick="cerrarMenu()"
+            class="absolute top-5 right-5 text-3xl font-light hover:scale-110 transition-transform">&times;
+        </button>
+
+        <header class="text-center mb-12 border-b border-[#4A4238]/20 pb-8 w-full max-w-2xl">
+            <h1 class="text-4xl md:text-5xl font-light tracking-[0.2em] uppercase mb-2">Nuestro Menú</h1>
+            <p class="italic font-light text-sm tracking-widest text-[#8C7E6D]">CAFETERÍA & PASTELERÍA ARTESANAL</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12 w-full max-w-4xl">
+
+            <section>
+                <h2 class="text-xl font-bold uppercase tracking-widest mb-6 border-b border-[#4A4238] inline-block">
+                    Cafés</h2>
+
+                <div class="space-y-6">
+                    <div class="flex flex-col">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-lg font-medium uppercase">Espresso Tradicional</span>
+                            <span class="font-bold text-sm">$2.50</span>
+                        </div>
+                        <p class="text-xs italic text-[#8C7E6D] mt-1">Intenso, con notas de chocolate amargo.</p>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-lg font-medium uppercase">Cappuccino Vainilla</span>
+                            <span class="font-bold text-sm">$4.00</span>
+                        </div>
+                        <p class="text-xs italic text-[#8C7E6D] mt-1">Espuma cremosa con esencia natural de vainilla.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-lg font-medium uppercase">Latte Macchiato</span>
+                            <span class="font-bold text-sm">$3.75</span>
+                        </div>
+                        <p class="text-xs italic text-[#8C7E6D] mt-1">Leche texturizada con un toque de café suave.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-bold uppercase tracking-widest mb-6 border-b border-[#4A4238] inline-block">
+                    Reposteria</h2>
+
+                <div class="space-y-6">
+                    <div class="flex flex-col">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-lg font-medium uppercase">Croissant de Mantequilla</span>
+                            <span class="font-bold text-sm">$3.00</span>
+                        </div>
+                        <p class="text-xs italic text-[#8C7E6D] mt-1">Hojaldre artesanal horneado cada mañana.</p>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-lg font-medium uppercase">Muffin de Arándanos</span>
+                            <span class="font-bold text-sm">$2.50</span>
+                        </div>
+                        <p class="text-xs italic text-[#8C7E6D] mt-1">Con frutos frescos y un toque de limón.</p>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-lg font-medium uppercase">Cheesecake Frutos Rojos</span>
+                            <span class="font-bold text-sm">$5.00</span>
+                        </div>
+                        <p class="text-xs italic text-[#8C7E6D] mt-1">Base crujiente con coulis artesanal.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer class="mt-16 text-center text-[10px] tracking-[0.3em] uppercase opacity-60">
+            <p>Visítanos en Av. Principal • Abierto todos los días</p>
+        </footer>
+    </div>
+
     <footer class="py-10 text-center border-t border-gray-200">
         <p class="text-xs tracking-widest uppercase">&copy; 2026 Mi Cafetería. Todos los derechos reservados.</p>
     </footer>
@@ -145,6 +232,32 @@
         menuLinks.forEach(link => {
             link.onclick = () => mobileMenu.classList.add('hidden');
         });
+    </script>
+
+    <script>
+        // Función para MOSTRAR el menú
+        function mostrarMenu() {
+            const menu = document.getElementById('menu-cafeteria');
+
+            // Quitamos 'hidden' para que exista en el DOM
+            menu.classList.remove('hidden');
+
+            // Opcional: Bloquear el scroll de la página de fondo para que no se mueva
+            document.body.style.overflow = 'hidden';
+
+            console.log("Menú desplegado con éxito por CS Digital Labs");
+        }
+
+        // Función para CERRAR el menú
+        function cerrarMenu() {
+            const menu = document.getElementById('menu-cafeteria');
+
+            // Volvemos a poner 'hidden'
+            menu.classList.add('hidden');
+
+            // Devolvemos el scroll a la página principal
+            document.body.style.overflow = 'auto';
+        }
     </script>
 </body>
 
